@@ -347,6 +347,7 @@ cc_library {
 // somewhere that needs the FIPS version.
 cc_library_static {
     name: "libcrypto_static",
+    recovery_available: true,
     visibility: [
         "//art/dex2oat",
         "//art/tools/hiddenapi",
@@ -761,6 +762,7 @@ rust_bindgen {
     wrapper_src: "src/rust/bssl-sys/wrapper.h",
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
     bindgen_flags: libbssl_sys_raw_flags,
     shared_libs: [
         "libcrypto",
@@ -784,6 +786,7 @@ cc_library_static {
     host_supported: true,
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
     min_sdk_version: "29",
     apex_available: [
         "//apex_available:platform",
@@ -881,6 +884,7 @@ rust_defaults {
 
 rust_library_rlib {
     name: "libbssl_sys",
+    recovery_available: true,
     defaults: ["libbssl_sys_defaults"],
     min_sdk_version: "29",
     apex_available: [
