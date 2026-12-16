@@ -872,6 +872,7 @@ rust_defaults {
     ],
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
 }
 
 rust_defaults {
@@ -955,6 +956,7 @@ rust_library {
     ],
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
 }
 
 rust_library {
